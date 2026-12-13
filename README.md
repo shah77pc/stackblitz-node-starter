@@ -1,5 +1,5 @@
 <!-- profile-project-panel -->
-<img src="assets/project-overview.png" alt="StackBlitz Node.js Starter: A minimal Node.js starter exported from StackBlitz. The entry point prints the active Node.js runtime version; no application features are present." width="1200">
+<img src="assets/project-overview.png" alt="StackBlitz Node Starter: A minimal Node.js starter that prints the current runtime version." width="1200">
 
 <details>
 <summary>Original documentation</summary>
