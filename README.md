@@ -1,6 +1,6 @@
 # StackBlitz Node Starter
 
-The linked StackBlitz project provides a minimal Node.js starter for running JavaScript locally. This repository preserves its files and edit link.
+A minimal Node.js starter from [StackBlitz](https://stackblitz.com/edit/node-gzjtvi) for running JavaScript locally. `index.js` prints the active Node.js runtime version.
 
 ## What is here
 
@@ -14,9 +14,9 @@ The linked StackBlitz project provides a minimal Node.js starter for running Jav
 
 With Node.js installed, run `node index.js`. The output is `Hello Node.js v<version>!`, where `<version>` is the runtime version on that machine. The current file runs directly.
 
-## Upstream source
+## Origin
 
-The code demonstrates a single console output statement. The original StackBlitz starter and its edit link are retained below. This README describes the upstream files as provided.
+The `node-gzjtvi` starter and edit link come from StackBlitz. The current source demonstrates a single console output statement.
 
 ## Original documentation
 # node-gzjtvi
