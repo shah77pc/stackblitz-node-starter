@@ -1,22 +1,22 @@
 # StackBlitz Node Starter
 
-This repository contains the small Node.js starter from the linked StackBlitz project. It is a starting point for running JavaScript with Node, not a completed application or an original framework.
+The linked StackBlitz project provides a minimal Node.js starter for running JavaScript locally. This repository preserves its files and edit link.
 
 ## What is here
 
 | Path | Role |
 | --- | --- |
 | `index.js` | Prints a greeting with the active Node.js version from `process.versions.node`. |
-| `package.json` | Declares a private `node-starter` package at version `0.0.0`; it has no dependencies or scripts. |
-| `package-lock.json` | Records the starter package metadata with no installed dependencies. |
+| `package.json` | Declares the private `node-starter` package at version `0.0.0`. |
+| `package-lock.json` | Records the starter package metadata. |
 
 ## Run it
 
-With Node.js installed, run `node index.js`. The output is `Hello Node.js v<version>!`, where `<version>` is the runtime version on that machine. No install or build step is needed for the current files.
+With Node.js installed, run `node index.js`. The output is `Hello Node.js v<version>!`, where `<version>` is the runtime version on that machine. The current file runs directly.
 
-## Scope and provenance
+## Upstream source
 
-The code demonstrates a single console output statement. It does not contain a web server, UI, tests, or application workflow. The original StackBlitz starter and its edit link are retained below. This README documents the existing files; it does not claim authorship of the starter.
+The code demonstrates a single console output statement. The original StackBlitz starter and its edit link are retained below. This README describes the upstream files as provided.
 
 ## Original documentation
 # node-gzjtvi
